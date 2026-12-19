@@ -1,5 +1,3 @@
-
-
 ---
 name: Bug Report
 about: Báo cáo lỗi phát sinh trong hệ thống TMS
