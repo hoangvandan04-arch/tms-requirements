@@ -60,3 +60,4 @@ Các yêu cầu được liên kết để hỗ trợ truy vết từ nhu cầu 
 - [Traceability Matrix - Wiki](https://github.com/hoangvandan04-arch/tms-requirements/wiki/Traceability-Matrix-%E2%80%90-TMS)
 - [GitHub Actions](https://github.com/hoangvandan04-arch/tms-requirements/actions)
 - [GitHub Project Board](https://github.com/users/hoangvandan04-arch/projects/1)
+- [Issue Templates](https://github.com/hoangvandan04-arch/tms-requirements/tree/main/.github/ISSUE_TEMPLATE)
