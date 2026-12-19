@@ -1,0 +1,27 @@
+name: Check Traceability
+
+on:
+  schedule:
+    - cron: '0 9 * * 1'
+  workflow_dispatch:
+
+permissions:
+  issues: read
+
+jobs:
+  check-gaps:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Find UC without FEAT
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          echo "=== UC khong lien ket FEAT ==="
+
+          gh issue list \
+            --repo "${{ github.repository }}" \
+            --state open \
+            --label "user-story" \
+            --json number,title,body \
+            --jq '.[] | select(.body | contains("FEAT cha") | not) | "UC #\(.number): \(.title)"'
