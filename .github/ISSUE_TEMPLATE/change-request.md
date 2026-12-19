@@ -1,11 +1,15 @@
 
+
 ---
 name: Change Request
 about: Đề xuất thay đổi yêu cầu của hệ thống TMS
 title: "[CR] "
-labels: change-request, needs-review
+labels:
+  - change-request
+  - needs-review
 assignees: ""
 ---
+
 
 ## 1. Thông tin yêu cầu thay đổi
 - Mã CR:
