@@ -1,0 +1,7 @@
+
+blank_issues_enabled: false
+
+contact_links:
+  - name: Tài liệu hướng dẫn dự án TMS
+    url: https://github.com/hoangvandan04-arch/tms-requirements
+    about: Xem README và thông tin quản lý yêu cầu của dự án.
