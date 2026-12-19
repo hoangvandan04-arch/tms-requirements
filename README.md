@@ -35,3 +35,28 @@
 - GitHub Issues: Quản lý yêu cầu.
 - GitHub Projects: Theo dõi tiến độ.
 - GitHub Labels: Phân loại và ưu tiên yêu cầu.
+
+## 5. Traceability Matrix
+
+Bảng dưới đây thể hiện mối liên kết giữa các yêu cầu NEED, FEAT, UC và SUPL trong dự án TMS.
+
+| NEED | FEAT | UC / CR liên quan | SUPL liên quan | Trạng thái |
+|---|---|---|---|---|
+| NEED-01 (#2) | FEAT-01 (#1) | UC-DK-01 (#11) | SUPL-P-01 (#12) | Done |
+
+### Mô tả liên kết
+
+- **NEED-01:** Sinh viên cần đăng ký môn học trực tuyến thuận tiện.
+- **FEAT-01:** Đăng ký môn học trực tuyến.
+- **UC-DK-01:** Sinh viên đăng ký môn học.
+- **SUPL-P-01:** Hiệu năng - phản hồi ≤ 2s với 5.000 CCU.
+
+### Kết luận
+
+Các yêu cầu được liên kết để hỗ trợ truy vết từ nhu cầu ban đầu đến tính năng, Use Case và yêu cầu phi chức năng liên quan.
+
+### Liên kết tài liệu
+
+- [Traceability Matrix - Wiki](https://github.com/hoangvandan04-arch/tms-requirements/wiki/Traceability-Matrix-%E2%80%90-TMS)
+- [GitHub Actions](https://github.com/hoangvandan04-arch/tms-requirements/actions)
+- [GitHub Project Board](https://github.com/users/hoangvandan04-arch/projects/1)
