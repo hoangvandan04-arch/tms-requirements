@@ -1,5 +1,3 @@
-
-
 ---
 name: Change Request
 about: Đề xuất thay đổi yêu cầu của hệ thống TMS
