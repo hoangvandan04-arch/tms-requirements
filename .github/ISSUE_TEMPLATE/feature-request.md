@@ -3,7 +3,9 @@
 name: Feature Request (FEAT)
 about: Đề xuất tính năng mới cho hệ thống TMS
 title: "[FEAT] "
-labels: feature, needs-analysis
+labels:
+  - feature
+  - needs-analysis
 assignees: ""
 ---
 
@@ -12,13 +14,13 @@ assignees: ""
 - Mô tả NEED:
 
 ## 2. Mô tả tính năng (FEAT)
-<!-- Hệ thống cần có khả năng gì? -->
+Hệ thống cần có khả năng gì?
 
 ## 3. Stakeholder liên quan
-<!-- Ai sẽ sử dụng hoặc hưởng lợi từ tính năng này? -->
+Ai sẽ sử dụng hoặc hưởng lợi từ tính năng này?
 
 ## 4. Lý do và mục tiêu
-<!-- Vấn đề hiện tại và mục tiêu cần đạt -->
+Vấn đề hiện tại và mục tiêu cần đạt.
 
 ## 5. Acceptance Criteria
 - [ ] Tiêu chí 1:
@@ -31,4 +33,4 @@ assignees: ""
 - [ ] Delighter
 
 ## 7. Dependencies
-<!-- FEAT này phụ thuộc vào FEAT nào khác? -->
+FEAT này phụ thuộc vào FEAT nào khác?
