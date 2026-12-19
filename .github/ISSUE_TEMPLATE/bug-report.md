@@ -1,9 +1,12 @@
 
+
 ---
 name: Bug Report
 about: Báo cáo lỗi phát sinh trong hệ thống TMS
 title: "[BUG] "
-labels: bug, needs-triage
+labels:
+  - bug
+  - needs-triage
 assignees: ""
 ---
 
