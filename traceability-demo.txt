@@ -1,7 +1,6 @@
 Traceability Demo
 Related requirement: UC-DK-01 (#11)
 Feature: FEAT-01 (#1)
-
 Pull Request traceability test
 Related UC: #11
 Related FEAT: #1
