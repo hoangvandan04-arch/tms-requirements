@@ -3,9 +3,12 @@
 name: User Story
 about: Tạo User Story cho tính năng TMS
 title: "[US] "
-labels: user-story, needs-analysis
+labels:
+  - user-story
+  - needs-analysis
 assignees: ""
 ---
+
 
 ## 1. User Story
 
